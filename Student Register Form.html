@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1 style="text-align: center;">STUDENT REGISTRATION FORM</h1>
+
+    <form>
+
+        <!-- Student Details -->
+        <h3><u>Student Details</u></h3>
+
+        <label>Student Name:</label><br>
+        <input type="text" name="student_name" placeholder="Enter your name" required autofocus><br><br>
+
+        <label>Email ID:</label><br>
+        <input type="email" name="email" placeholder="abc@gmail.com" required><br><br>
+
+        <label>Password:</label><br>
+        <input type="password" name="password" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="number" name="age" min="10" max="100" required><br><br>
+
+        <label>Date of Birth:</label><br>
+        <input type="date" name="dob" required><br><br>
+
+        <label>Preferred Class Time:</label><br>
+        <input type="time" name="class_time"><br><br>
+
+        <!-- Gender -->
+        <h3>Gender</h3>
+        <input type="radio" id="Male" name="gender" value="Male" required>
+        <label for="Male"> Male</label><br>
+
+        <input type="radio" id="Female" name="gender" value="Female">
+        <label for="Female"> Female</label>
+
+        <!-- Course Details -->
+        <h3>Course Details</h3>
+
+        <label>Select Course:</label><br>
+        <select name="course" required>
+            <option value="">Select</option>
+            <option value="Java full stack">JFS</option>
+            <option value="Python full stack">PFS</option>
+            <option value="Data analyst">Data analyst</option>
+        </select><br><br>
+
+        <label>Skill Level:</label><br>
+        <input type="range" name="skill" min="1" max="10"><br><br>
+
+        <!-- Documents -->
+        <h3>Upload Documents</h3>
+        <input type="file" name="documents"><br><br>
+
+        <!-- Additional Information -->
+        <h3>Additional Information</h3>
+
+        <textarea name="message" placeholder="Enter your address or message"></textarea><br><br>
+
+        <input type="checkbox" name="agree" required> I agree to all terms and conditions.<br><br>
+
+        <!-- Extra Input Attributes -->
+        <h3>Validation Fields</h3>
+
+        <input type="text" minlength="4" placeholder="Min 4 characters" required><br><br>
+
+        <input type="text" maxlength="4" placeholder="Max 4 characters"><br><br>
+
+        <input type="text" value="abc@gmail.com" readonly><br><br>
+
+        <input type="tel" name="phone" placeholder="phone number" pattern="[0-9]{10}" required><br><br>
+
+        <!-- Buttons -->
+        <h3>Actions</h3>
+
+        <input type="submit" value="Register">
+        <input type="reset">
+        <input type="button" value="Help">
+        <input type="submit" value="Disabled" disabled>
+
+    </form>
+
+</body>
+</html>
